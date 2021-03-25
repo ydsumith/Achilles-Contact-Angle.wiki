@@ -50,7 +50,7 @@ This file will contain all necessary parameters to control the calculation.
 Here,
 * plate --- atom type for plate/platinum
 * water --- atom type for water molecules (oxygen or CGMD)
-* debug --- 1 for turning one debug for detailed result generation, 0 for minimal output
+* debug --- 1 for turning on debug for detailed result generation, 0 for minimal output
 * rcut --- cutoff radius to perform the neighbor search
 * for other items please refer to the journal article.
 
@@ -63,3 +63,14 @@ This file will contain names of all data files (*.xyz) with coordinate informati
 If you find this tool as useful please cite the below paper.
 
 Yesudasan, Sumith. Achilles: A Tool for Contact Angle Estimation from Molecular Dynamics Simulations. Preprints 2021, 2021010148 (doi: 10.20944/preprints202101.0148.v1).
+
+## 5. Bugs and Errors
+
+If you find any issues with this distribution please send me an email with screenshot of your error/issue to sumith . yesudasan @ shsu . edu
+
+### known issues:
+
+Issue # 1:
+If you haven't installed the required dot NET distribution then you will get an error like below.
+
+<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image7.PNG" alt="Image 7 not found" width="750"/>
