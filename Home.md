@@ -15,6 +15,7 @@ This includes images with marking of the contact point, tangent, plate surface e
 ## Step 1: Download
 Download the Achilles from [link1](https://myshsu-my.sharepoint.com/:u:/g/personal/sxy021_shsu_edu/EQT_oxRUbBBNlUFvI2tYUFcBu0B9wQt-wMB8aEO1kTUk8A?e=E2TEpD) or [link2](https://github.com/ydsumith/Achilles-Contact-Angle)
 
+![Image 1 not found](https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image1.PNG)
 
 ## 3. Usage
   A detailed demo is included in the below video
