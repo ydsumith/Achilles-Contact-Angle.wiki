@@ -15,13 +15,13 @@ This includes images with marking of the contact point, tangent, plate surface e
 ## Step 1: Download
 Download the Achilles from [link1](https://myshsu-my.sharepoint.com/:u:/g/personal/sxy021_shsu_edu/EQT_oxRUbBBNlUFvI2tYUFcBu0B9wQt-wMB8aEO1kTUk8A?e=E2TEpD) or [link2](https://github.com/ydsumith/Achilles-Contact-Angle)
 
-![Image 1 not found](https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image1.PNG)
+<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image1.PNG" alt="Image 1 not found" width="500"/>
 
 ## Step 2: Unzip the files
 Use 7zip or alternate software to unzip the ACHILLES to a local folder.
 After unzipping it will appear as **net5.0**
 
-![Image 2 not found](https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image%202.PNG)
+<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image%202.PNG" alt="Image 2 not found" width="500"/>
 
 ## 3. Usage
   A detailed demo is included in the below video
