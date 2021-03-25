@@ -17,6 +17,12 @@ Download the Achilles from [link1](https://myshsu-my.sharepoint.com/:u:/g/person
 
 ![Image 1 not found](https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image1.PNG)
 
+## Step 2: Unzip the files
+Use 7zip or alternate software to unzip the ACHILLES to a local folder.
+After unzipping it will appear as **net5.0**
+
+![Image 2 not found](https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image%202.PNG)
+
 ## 3. Usage
   A detailed demo is included in the below video
   
