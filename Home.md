@@ -9,7 +9,11 @@ This includes images with marking of the contact point, tangent, plate surface e
 
 # 1. Pre requisite
 * Windows 10 Operating System 64 bit
-* dot NET 5.0 desktop runtime (link)
+* dot NET 5.0 desktop runtime ([.NET Desktop Runtime 5.0.4](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-aspnetcore-5.0.4-windows-x64-binaries))
+
+Don't get confused with 1) SDK, 2) ASP.NET Core Runtime and 3) .NET Runtime.
+
+What you need is "**.NET Desktop Runtime 5.0.4**"
 
 # 2. Installation
 ## Step 1: Download
@@ -17,7 +21,7 @@ Download the Achilles from
 [link1](https://myshsu-my.sharepoint.com/:u:/g/personal/sxy021_shsu_edu/EQT_oxRUbBBNlUFvI2tYUFcBu0B9wQt-wMB8aEO1kTUk8A?e=E2TEpD) or 
 [link2](https://github.com/ydsumith/Achilles-Contact-Angle)
 
-<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image1.PNG" alt="Image 1 not found" width="500"/>
+<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image11.PNG" alt="Image 11 not found" width="700"/>
 
 ## Step 2: Unzip the files
 
@@ -58,6 +62,21 @@ Here,
 ### 3.3 pathway.txt
 This file will contain names of all data files (*.xyz) with coordinate information
 <img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image4.PNG" alt="Image 4 not found" width="500"/>
+
+### 3.4  Execute via CMD
+The best way to run ACHILLES is through CMD window.
+If everything goes well, then you will see a message as shown below.
+
+<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image8.PNG" alt="Image 8 not found" width="400"/>
+
+Additionally, you can see all the details of the calculations performed and results from the logfile (sample below)
+
+<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image9.PNG" alt="Image 9 not found" width="750"/>
+
+Further, the user can also visualize each step of the processing through high quality image outputs (sample below)
+
+<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image10.PNG" alt="Image 10 not found" width="750"/>
+
 
 ## 4. Citation
 If you find this tool as useful please cite the below paper.
