@@ -49,7 +49,7 @@ The expected input for this software is xyz format as given below.
 
 This file will contain all necessary parameters to control the calculation.
 
-<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image3.PNG" alt="Image 3 not found" width="200"/>
+<img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image30.PNG" alt="Image 30 not found" width="200"/>
 
 Here,
 * plate --- atom type for plate/platinum
