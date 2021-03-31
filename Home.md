@@ -51,21 +51,21 @@ This file will contain all necessary parameters to control the calculation.
 
 <img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image3.PNG" alt="Image 3 not found" width="400"/>
 
-Here,
-* plate --- atom type for plate/platinum
-* water --- atom type for water molecules (oxygen or CGMD)
-* debug --- 1 for turning on debug for detailed result generation, 0 for minimal output
-* rcut --- cutoff radius to perform the neighbor search
-* for other items please refer to the journal article.
+Here,  
+plate   --- atom types for solid substrate (if you have more than one type of atom, then separate them with a white space)  
+water   --- atom types for liquid droplet (if you have more than one type of atom, then separate them with a white space)  
+debug   --- 1 for turning on debug for detailed result generation, 0 for minimal output  
+rcut    --- cutoff radius to perform the neighbor search  
+for other items please refer to the journal article.  
 
 
-### 3.3 pathway.txt
-This file will contain names of all data files (*.xyz) with coordinate information
+### 3.3 pathway.txt  
+This file will contain names of all data files (*.xyz) with coordinate information  
 <img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image4.PNG" alt="Image 4 not found" width="500"/>
 
 ### 3.4  Execute via CMD
-The best way to run ACHILLES is through CMD window.
-If everything goes well, then you will see a message as shown below.
+The best way to run ACHILLES is through CMD window.  
+If everything goes well, then you will see a message as shown below.  
 
 <img src="https://github.com/ydsumith/Achilles-Contact-Angle/blob/main/Images/image8.PNG" alt="Image 8 not found" width="400"/>
 
