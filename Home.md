@@ -11,7 +11,7 @@ Do you want Achilles to include a feature or have a bug? ([report here](https://
 
 # 1. Pre requisite
 * Windows 10 Operating System 64 bit
-* dot NET 5.0 desktop runtime ([.NET Desktop Runtime 5.0.4](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-aspnetcore-5.0.4-windows-x64-binaries))
+* dot NET 5.0 desktop runtime ([.NET Desktop Runtime 5.0.4](https://dotnet.microsoft.com/download/dotnet/5.0))
 
 Don't get confused with 1) SDK, 2) ASP.NET Core Runtime and 3) .NET Runtime.
 
