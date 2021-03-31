@@ -6,6 +6,8 @@ The program will give out detailed information of every step mentioned in the pa
 
 This includes images with marking of the contact point, tangent, plate surface etc.
 
+Do you want Achilles to include a feature or have a bug? ([report here](https://github.com/ydsumith/Achilles-Contact-Angle/issues))
+
 
 # 1. Pre requisite
 * Windows 10 Operating System 64 bit
