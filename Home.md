@@ -17,7 +17,7 @@ What you need is "**.NET Desktop Runtime 5.0.4**"
 
 # 2. Installation
 ## Step 1: Download
-Download the Achilles from 
+Download the Achillesv2 from 
 [link1](https://myshsu-my.sharepoint.com/:u:/g/personal/sxy021_shsu_edu/EQT_oxRUbBBNlUFvI2tYUFcBu0B9wQt-wMB8aEO1kTUk8A?e=E2TEpD) or 
 [link2](https://github.com/ydsumith/Achilles-Contact-Angle)
 
